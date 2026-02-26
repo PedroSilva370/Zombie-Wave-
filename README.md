@@ -22,7 +22,7 @@ The main objective of this project was to:
 - Strengthen problem-solving skills  
 - Design and implement interactive mechanics  
 - Structure a complete and functional game experience  
-<img width="600" height="435" alt="Screenshot 2026-02-13 143000" src="https://s4.ezgif.com/tmp/ezgif-4101757508c12d40.gif" />
+
 ---
 
 ## Technical Implementation
